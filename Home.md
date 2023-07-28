@@ -1,5 +1,6 @@
 Welcome to the git_NT_wk13_AuthenticateMe_Airbnb wiki!
 
+```
 store = {
   session: {},
   spots: {
@@ -71,3 +72,4 @@ store = {
     },
   },
 };
+```
