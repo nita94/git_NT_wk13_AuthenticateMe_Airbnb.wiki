@@ -1,15 +1,13 @@
 ## Database Schema Design
 
-## Database Schema Design
-
-![airbnb-database-schema](REPO_URL/raw/main/images/airbnb_dbdiagram.png)
-
+![airbnb-database-schema](https://github.com/nita94/git_NT_wk13_AuthenticateMe_Airbnb/raw/main/images/airbnb_dbdiagram.png)
 
 ## API Documentation
 
-## USER AUTHENTICATION/AUTHORIZATION
+### USER AUTHENTICATION/AUTHORIZATION
 
-### All endpoints that require authentication
+#### All endpoints that require authentication
+
 
 All endpoints that require a current user to be logged in.
 
