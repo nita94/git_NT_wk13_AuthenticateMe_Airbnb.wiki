@@ -1,10 +1,9 @@
 ## Database Schema Design
 
-![airbnb-database-schema](./images/airbnb_dbdiagram.png)
+## Database Schema Design
 
-<!--!!ADD -->
-<!-- `<insert database schema design here>` -->
-<!--!!END_ADD -->
+![airbnb-database-schema](REPO_URL/raw/main/images/airbnb_dbdiagram.png)
+
 
 ## API Documentation
 
